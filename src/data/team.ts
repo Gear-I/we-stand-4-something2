@@ -14,10 +14,10 @@ export interface Member {
 export const TEAM: Member[] = [
   {
     name: 'Emmanuel Jenkins',
-    role: 'Founder and Director',
+    role: 'Founder and Executive Director',
     href: 'emmanuel/',
-    photo: wix('f45d39_0f746333cff946bda5b82c822bd27a7e~mv2.jpeg/v1/fill/w_654,h_634,al_c,lg_1,q_85/Emmanuel%20Jenkins.jpeg'),
-    thumb: wix('0bae78_65688fe79512416aabb7ebcc737b1519~mv2_d_1440_1440_s_2.jpg/v1/fill/w_480,h_480,al_c,q_80,usm_0.66_1.00_0.01/emmanuel.jpg'),
+    photo: url('images/emmanuel-jenkins.jpg'),
+    thumb: url('images/emmanuel-jenkins.jpg'),
   },
   {
     name: 'Marissa Castello',
